@@ -2,32 +2,32 @@
   "workflow": "macro_kpis",
   "ok": true,
   "note": "3/3 sub-sources refreshed",
-  "as_of": "2026-12-01T21:40:59+00:00",
+  "as_of": "2026-12-02T09:45:16+00:00",
   "github": {
-    "run_id": "46751441796",
-    "run_number": "320",
+    "run_id": "46854061174",
+    "run_number": "321",
     "ref": "refs/heads/main",
-    "sha": "214bb3372329617cad767db76e5da99f4f37dcb1"
+    "sha": "63c80679499f32e33f53ffdb7595ad15e3d0f997"
   },
   "payload": {
     "sbp_rates": {
       "ok": true,
-      "date": "2026-12-01",
-      "rows": 1798,
+      "date": "2026-12-02",
+      "rows": 1799,
       "tbill_3m_pct": 11.999,
       "reserves_total_usd_mn": 26749.5
     },
     "kse100": {
       "ok": true,
-      "date": "2026-12-01",
-      "rows": 555,
-      "kse100_close": 177581.48
+      "date": "2026-12-02",
+      "rows": 556,
+      "kse100_close": 177131.33
     },
     "cpi": {
       "ok": true,
-      "date": "2026-12-01",
-      "rows": 1807,
-      "cpi_yoy_pct": 9.6
+      "date": "2026-12-02",
+      "rows": 1808,
+      "cpi_yoy_pct": 9.7
     }
   }
 }
