@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "model": "rule-based-v2",
   "thinking_budget": 0,
   "headline": "CAUTIOUS \u2014 selective adds only, no new shorts",
@@ -20,11 +20,11 @@
     },
     {
       "symbol": "OGDC",
-      "bucket": "ADD",
+      "bucket": "BUY",
       "conviction": "MEDIUM",
       "sector": "Oil & Gas E&P",
       "target_weight_pct": 8.5,
-      "reason": "+value:BUY_VALUE; +Price +4.0% above 200-day SMA; -macro(Oil & Gas E&P-1)",
+      "reason": "+value:BUY_VALUE; +Price +4.0% above 200-day SMA; +macro(Oil & Gas E&P+2)",
       "contributing_signals": [
         "Price +4.0% above 200-day SMA",
         "Top-5 by momentum but market filter off",
@@ -45,6 +45,39 @@
         "position_size_pkr": null,
         "hold_horizon_days": 21,
         "rationale": "ATR14=1.2% \u00d7 sector_mult=1.7\u00d7 \u00d7 1.5\u03c3 = 3.0% stop; target 2.5R = 7.5%; size sized to risk 0.5% of account.",
+        "sector_volatility_mult": 1.7,
+        "overlay_applied": [
+          "size adjusted to 8.50% by playbook overlay"
+        ]
+      }
+    },
+    {
+      "symbol": "POL",
+      "bucket": "ADD",
+      "conviction": "MEDIUM",
+      "sector": "Oil & Gas E&P",
+      "target_weight_pct": 8.5,
+      "reason": "-value:SELL_VALUE; +Positive 150d momentum +14.2%; +macro(Oil & Gas E&P+2)",
+      "contributing_signals": [
+        "Positive 150d momentum +14.2%",
+        "Price +12.8% above 200-day SMA",
+        "Top-5 by momentum but market filter off",
+        "playbook:pkr_devaluation_shock:sector_overlay:upgrade_one"
+      ],
+      "position_plan": {
+        "symbol": "POL",
+        "sector": "Oil & Gas E&P",
+        "entry_price": 748.84,
+        "atr_14_pct": 0.86,
+        "stop_loss_price": 730.12,
+        "stop_loss_pct": 2.5,
+        "target_price": 795.64,
+        "target_pct": 6.25,
+        "reward_to_risk_ratio": 2.5,
+        "position_size_pct": 8.5,
+        "position_size_pkr": null,
+        "hold_horizon_days": 21,
+        "rationale": "ATR14=0.9% \u00d7 sector_mult=1.7\u00d7 \u00d7 1.5\u03c3 = 2.5% stop; target 2.5R = 6.2%; size sized to risk 0.5% of account.",
         "sector_volatility_mult": 1.7,
         "overlay_applied": [
           "size adjusted to 8.50% by playbook overlay"
@@ -106,47 +139,14 @@
         "rationale": "ATR14=1.0% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 2.6% stop; target 2.5R = 6.5%; size sized to risk 0.5% of account.",
         "sector_volatility_mult": 1.0
       }
-    },
-    {
-      "symbol": "POL",
-      "bucket": "ADD",
-      "conviction": "LOW",
-      "sector": "Oil & Gas E&P",
-      "target_weight_pct": 8.5,
-      "reason": "-value:SELL_VALUE; +Positive 150d momentum +14.2%; +mom150d=+14.2%",
-      "contributing_signals": [
-        "Positive 150d momentum +14.2%",
-        "Price +12.8% above 200-day SMA",
-        "Top-5 by momentum but market filter off",
-        "playbook:pkr_devaluation_shock:sector_overlay:upgrade_one"
-      ],
-      "position_plan": {
-        "symbol": "POL",
-        "sector": "Oil & Gas E&P",
-        "entry_price": 748.84,
-        "atr_14_pct": 0.86,
-        "stop_loss_price": 730.12,
-        "stop_loss_pct": 2.5,
-        "target_price": 795.64,
-        "target_pct": 6.25,
-        "reward_to_risk_ratio": 2.5,
-        "position_size_pct": 8.5,
-        "position_size_pkr": null,
-        "hold_horizon_days": 21,
-        "rationale": "ATR14=0.9% \u00d7 sector_mult=1.7\u00d7 \u00d7 1.5\u03c3 = 2.5% stop; target 2.5R = 6.2%; size sized to risk 0.5% of account.",
-        "sector_volatility_mult": 1.7,
-        "overlay_applied": [
-          "size adjusted to 8.50% by playbook overlay"
-        ]
-      }
     }
   ],
   "key_drivers": [
     "pkr_weak",
+    "copper_down",
     "rate_up",
-    "oil_down",
     "gold_down",
-    "copper_down"
+    "cotton_up"
   ],
   "key_risks": [
     "pkr_weak active \u2014 see macro tab.",
@@ -159,7 +159,7 @@
   "raw_llm_text": "",
   "thinking_trace": "",
   "briefing_summary": {
-    "as_of": "2026-12-03T04:11:50+00:00",
+    "as_of": "2026-12-04T05:30:02+00:00",
     "regime": {
       "as_of": "2026-09-23",
       "regime": "NORMAL",
@@ -205,8 +205,8 @@
       "changes": [
         {
           "symbol": "OGDC",
-          "from": "HOLD",
-          "to": "ADD",
+          "from": "ADD",
+          "to": "BUY",
           "via": "sector_overlay:Oil & Gas E&P:upgrade_one"
         },
         {
