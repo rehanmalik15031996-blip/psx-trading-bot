@@ -2,12 +2,12 @@
   "workflow": "macro_kpis",
   "ok": true,
   "note": "3/3 sub-sources refreshed",
-  "as_of": "2026-12-08T00:57:54+00:00",
+  "as_of": "2026-12-08T14:43:28+00:00",
   "github": {
-    "run_id": "47958355416",
-    "run_number": "327",
+    "run_id": "48084685197",
+    "run_number": "328",
     "ref": "refs/heads/main",
-    "sha": "38cb8e9c718452f03208d3291b086d335a6db697"
+    "sha": "3cccb1bc5aae2dafa5c95b9e502cb6e00ac695d1"
   },
   "payload": {
     "sbp_rates": {
@@ -21,7 +21,7 @@
       "ok": true,
       "date": "2026-12-08",
       "rows": 560,
-      "kse100_close": 171835.65
+      "kse100_close": 171657.91
     },
     "cpi": {
       "ok": true,
