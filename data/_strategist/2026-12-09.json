@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-12-09",
+  "model": "rule-based-v2",
+  "thinking_budget": 0,
+  "headline": "NORMAL \u2014 no high-conviction names, stay defensive",
+  "risk_stance": "NORMAL",
+  "conviction": "LOW",
+  "narrative": "Normal stance (LOW confidence). Top driver: rate_up (MODERATE). Tape: KSE-100 +2.7%/5d, normal vol regime.",
+  "agrees_with_phase1": true,
+  "phase1_disagreement_note": "",
+  "actions": [],
+  "key_drivers": [
+    "rate_up",
+    "oil_down",
+    "gold_down",
+    "copper_down",
+    "cotton_up"
+  ],
+  "key_risks": [
+    "rate_up active \u2014 see macro tab."
+  ],
+  "macro_lens": "Normal stance (LOW confidence). Top driver: rate_up (MODERATE). Tape: KSE-100 +2.7%/5d, normal vol regime.",
+  "behavioural_lens": "",
+  "fallback_used": true,
+  "raw_llm_text": "",
+  "thinking_trace": "",
+  "briefing_summary": {
+    "as_of": "2026-12-09T18:18:03+00:00",
+    "regime": {
+      "as_of": "2026-09-23",
+      "regime": "NORMAL",
+      "exposure_multiplier": 1.0,
+      "reason": "Rule-based: no stress markers",
+      "flags": [],
+      "indicators": {
+        "universe_ret_5d": 0.0272,
+        "universe_ret_21d": -0.0398,
+        "universe_150d_log_ret": -0.1196,
+        "breadth_pct_up_today": 80.0
+      },
+      "note": "Regime classification uses rule-based fallback. Connect an Anthropic API key to enable Claude-powered regime detection."
+    },
+    "predictions_count": 5,
+    "playbook_analogues_count": 1
+  },
+  "playbook_overlay_log": []
+}
