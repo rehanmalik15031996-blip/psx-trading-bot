@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "model": "rule-based-v2",
   "thinking_budget": 0,
   "headline": "NORMAL \u2014 no high-conviction names, stay defensive",
   "risk_stance": "NORMAL",
   "conviction": "LOW",
-  "narrative": "Normal stance (LOW confidence). Top driver: copper_down (STRONG). Tape: KSE-100 +2.7%/5d, normal vol regime.\n\n[Playbook overlay] [mf_universe_distribution_broad] Broad MF distribution across top-30 universe \u2014 reduce gross exposure 10-20%. || [distribution_day_signature] Distribution-day signature \u2014 KSE100 closed in lower 25% of wide intraday range. Treat next session as continuation-down bias; don't chase intraday rallies.",
+  "narrative": "Normal stance (LOW confidence). Top driver: copper_down (STRONG). Tape: KSE-100 +2.7%/5d, normal vol regime.\n\n[Playbook overlay] [mf_universe_distribution_broad] Broad MF distribution across top-30 universe \u2014 reduce gross exposure 10-20%.",
   "agrees_with_phase1": true,
   "phase1_disagreement_note": "",
   "actions": [
@@ -20,15 +20,14 @@
     },
     {
       "symbol": "MCB",
-      "bucket": "WATCH",
+      "bucket": "HOLD",
       "conviction": "MEDIUM",
       "sector": "Banking",
       "target_weight_pct": 10.0,
       "reason": "+macro(Banking+4); -mom150d=-7.7%",
       "contributing_signals": [
         "macro(Banking+4)",
-        "mom150d=-7.7%",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "mom150d=-7.7%"
       ],
       "position_plan": {
         "symbol": "MCB",
@@ -44,23 +43,19 @@
         "position_size_pkr": null,
         "hold_horizon_days": 21,
         "rationale": "ATR14=1.5% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 2.5% stop; target 2.5R = 6.2%; size sized to risk 0.5% of account.",
-        "sector_volatility_mult": 1.0,
-        "overlay_applied": [
-          "action downgraded HOLD -> WATCH by overlay"
-        ]
+        "sector_volatility_mult": 1.0
       }
     },
     {
       "symbol": "HBL",
-      "bucket": "WATCH",
+      "bucket": "HOLD",
       "conviction": "MEDIUM",
       "sector": "Banking",
       "target_weight_pct": 10.0,
       "reason": "+macro(Banking+4); -mom150d=-7.5%",
       "contributing_signals": [
         "macro(Banking+4)",
-        "mom150d=-7.5%",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "mom150d=-7.5%"
       ],
       "position_plan": {
         "symbol": "HBL",
@@ -76,23 +71,19 @@
         "position_size_pkr": null,
         "hold_horizon_days": 21,
         "rationale": "ATR14=1.0% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 2.6% stop; target 2.5R = 6.5%; size sized to risk 0.5% of account.",
-        "sector_volatility_mult": 1.0,
-        "overlay_applied": [
-          "action downgraded HOLD -> WATCH by overlay"
-        ]
+        "sector_volatility_mult": 1.0
       }
     },
     {
       "symbol": "UBL",
-      "bucket": "WATCH",
+      "bucket": "HOLD",
       "conviction": "MEDIUM",
       "sector": "Banking",
       "target_weight_pct": 10.0,
       "reason": "+macro(Banking+4); -mom150d=-11.4%",
       "contributing_signals": [
         "macro(Banking+4)",
-        "mom150d=-11.4%",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "mom150d=-11.4%"
       ],
       "position_plan": {
         "symbol": "UBL",
@@ -108,15 +99,12 @@
         "position_size_pkr": null,
         "hold_horizon_days": 21,
         "rationale": "ATR14=1.5% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 3.0% stop; target 2.5R = 7.4%; size sized to risk 0.5% of account.",
-        "sector_volatility_mult": 1.0,
-        "overlay_applied": [
-          "action downgraded HOLD -> WATCH by overlay"
-        ]
+        "sector_volatility_mult": 1.0
       }
     },
     {
       "symbol": "MEBL",
-      "bucket": "WATCH",
+      "bucket": "HOLD",
       "conviction": "MEDIUM",
       "sector": "Banking",
       "target_weight_pct": 10.0,
@@ -124,8 +112,7 @@
       "contributing_signals": [
         "Positive 150d momentum +12.4%",
         "Price +11.2% above 200-day SMA",
-        "Top-5 by momentum but market filter off",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "Top-5 by momentum but market filter off"
       ],
       "position_plan": {
         "symbol": "MEBL",
@@ -141,23 +128,19 @@
         "position_size_pkr": null,
         "hold_horizon_days": 21,
         "rationale": "ATR14=1.7% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 3.9% stop; target 2.5R = 9.8%; size sized to risk 0.5% of account.",
-        "sector_volatility_mult": 1.0,
-        "overlay_applied": [
-          "action downgraded HOLD -> WATCH by overlay"
-        ]
+        "sector_volatility_mult": 1.0
       }
     },
     {
       "symbol": "NBP",
-      "bucket": "WATCH",
+      "bucket": "HOLD",
       "conviction": "MEDIUM",
       "sector": "Banking",
       "target_weight_pct": 6.93,
       "reason": "+macro(Banking+4); -mom150d=-43.9% (high-vol)",
       "contributing_signals": [
         "macro(Banking+4)",
-        "mom150d=-43.9% (high-vol)",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "mom150d=-43.9% (high-vol)"
       ],
       "position_plan": {
         "symbol": "NBP",
@@ -173,10 +156,7 @@
         "position_size_pkr": null,
         "hold_horizon_days": 21,
         "rationale": "ATR14=1.9% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 7.2% stop; target 2.5R = 18.0%; size sized to risk 0.5% of account.",
-        "sector_volatility_mult": 1.0,
-        "overlay_applied": [
-          "action downgraded HOLD -> WATCH by overlay"
-        ]
+        "sector_volatility_mult": 1.0
       }
     }
   ],
@@ -184,12 +164,12 @@
     "copper_down",
     "cotton_up",
     "rate_up",
-    "gold_down",
-    "btc_risk_off"
+    "oil_down",
+    "pkr_weak"
   ],
   "key_risks": [
     "rate_up active \u2014 see macro tab.",
-    "btc_risk_off active \u2014 see macro tab."
+    "pkr_weak active \u2014 see macro tab."
   ],
   "macro_lens": "Normal stance (LOW confidence). Top driver: copper_down (STRONG). Tape: KSE-100 +2.7%/5d, normal vol regime.",
   "behavioural_lens": "",
@@ -197,7 +177,7 @@
   "raw_llm_text": "",
   "thinking_trace": "",
   "briefing_summary": {
-    "as_of": "2026-12-10T20:03:16+00:00",
+    "as_of": "2026-12-11T21:17:35+00:00",
     "regime": {
       "as_of": "2026-09-23",
       "regime": "NORMAL",
@@ -213,7 +193,7 @@
       "note": "Regime classification uses rule-based fallback. Connect an Anthropic API key to enable Claude-powered regime detection."
     },
     "predictions_count": 5,
-    "playbook_analogues_count": 2
+    "playbook_analogues_count": 1
   },
   "playbook_overlay_log": [
     {
@@ -233,54 +213,9 @@
           "via": "size_haircut"
         }
       ]
-    },
-    {
-      "case_id": "distribution_day_signature",
-      "match_score": 2.6,
-      "fired_triggers": [
-        "kse100_intraday_range_gte:0.8",
-        "kse100_close_in_range_lte:25"
-      ],
-      "changes": [
-        {
-          "symbol": "MCB",
-          "from": "HOLD",
-          "to": "WATCH",
-          "via": "sector_overlay:Banking:downgrade_one"
-        },
-        {
-          "symbol": "HBL",
-          "from": "HOLD",
-          "to": "WATCH",
-          "via": "sector_overlay:Banking:downgrade_one"
-        },
-        {
-          "symbol": "UBL",
-          "from": "HOLD",
-          "to": "WATCH",
-          "via": "sector_overlay:Banking:downgrade_one"
-        },
-        {
-          "symbol": "MEBL",
-          "from": "HOLD",
-          "to": "WATCH",
-          "via": "sector_overlay:Banking:downgrade_one"
-        },
-        {
-          "symbol": "NBP",
-          "from": "HOLD",
-          "to": "WATCH",
-          "via": "sector_overlay:Banking:downgrade_one"
-        },
-        {
-          "conviction_cap": "MEDIUM",
-          "via": "conviction_cap"
-        }
-      ]
     }
   ],
   "playbook_overlay_notes": [
-    "[mf_universe_distribution_broad] Broad MF distribution across top-30 universe \u2014 reduce gross exposure 10-20%.",
-    "[distribution_day_signature] Distribution-day signature \u2014 KSE100 closed in lower 25% of wide intraday range. Treat next session as continuation-down bias; don't chase intraday rallies."
+    "[mf_universe_distribution_broad] Broad MF distribution across top-30 universe \u2014 reduce gross exposure 10-20%."
   ]
 }

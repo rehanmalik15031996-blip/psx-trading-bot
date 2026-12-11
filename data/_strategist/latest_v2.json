@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "headline": "NORMAL \u2014 no high-conviction names, stay defensive",
   "regime": "NORMAL",
   "regime_confidence": "LOW",
@@ -25,15 +25,14 @@
         "symbol": "MCB",
         "sector": "Banking",
         "score": 0.143,
-        "action": "WATCH",
+        "action": "HOLD",
         "conviction": "MEDIUM",
         "expected_5d_pct": null,
         "expected_21d_pct": null,
         "why": "+macro(Banking+4); -mom150d=-7.7%",
         "key_drivers": [
           "macro(Banking+4)",
-          "mom150d=-7.7%",
-          "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+          "mom150d=-7.7%"
         ],
         "key_risks": [],
         "tags": [
@@ -53,10 +52,7 @@
           "position_size_pkr": null,
           "hold_horizon_days": 21,
           "rationale": "ATR14=1.5% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 2.5% stop; target 2.5R = 6.2%; size sized to risk 0.5% of account.",
-          "sector_volatility_mult": 1.0,
-          "overlay_applied": [
-            "action downgraded HOLD -> WATCH by overlay"
-          ]
+          "sector_volatility_mult": 1.0
         },
         "components": {
           "predict": 0.0,
@@ -72,15 +68,14 @@
         "symbol": "HBL",
         "sector": "Banking",
         "score": 0.143,
-        "action": "WATCH",
+        "action": "HOLD",
         "conviction": "MEDIUM",
         "expected_5d_pct": null,
         "expected_21d_pct": null,
         "why": "+macro(Banking+4); -mom150d=-7.5%",
         "key_drivers": [
           "macro(Banking+4)",
-          "mom150d=-7.5%",
-          "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+          "mom150d=-7.5%"
         ],
         "key_risks": [],
         "tags": [
@@ -100,10 +95,7 @@
           "position_size_pkr": null,
           "hold_horizon_days": 21,
           "rationale": "ATR14=1.0% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 2.6% stop; target 2.5R = 6.5%; size sized to risk 0.5% of account.",
-          "sector_volatility_mult": 1.0,
-          "overlay_applied": [
-            "action downgraded HOLD -> WATCH by overlay"
-          ]
+          "sector_volatility_mult": 1.0
         },
         "components": {
           "predict": 0.0,
@@ -119,15 +111,14 @@
         "symbol": "UBL",
         "sector": "Banking",
         "score": 0.135,
-        "action": "WATCH",
+        "action": "HOLD",
         "conviction": "MEDIUM",
         "expected_5d_pct": null,
         "expected_21d_pct": null,
         "why": "+macro(Banking+4); -mom150d=-11.4%",
         "key_drivers": [
           "macro(Banking+4)",
-          "mom150d=-11.4%",
-          "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+          "mom150d=-11.4%"
         ],
         "key_risks": [],
         "tags": [
@@ -147,10 +138,7 @@
           "position_size_pkr": null,
           "hold_horizon_days": 21,
           "rationale": "ATR14=1.5% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 3.0% stop; target 2.5R = 7.4%; size sized to risk 0.5% of account.",
-          "sector_volatility_mult": 1.0,
-          "overlay_applied": [
-            "action downgraded HOLD -> WATCH by overlay"
-          ]
+          "sector_volatility_mult": 1.0
         },
         "components": {
           "predict": 0.0,
@@ -166,20 +154,18 @@
         "symbol": "MEBL",
         "sector": "Banking",
         "score": 0.127,
-        "action": "WATCH",
+        "action": "HOLD",
         "conviction": "MEDIUM",
-        "expected_5d_pct": -0.431,
+        "expected_5d_pct": -0.061,
         "expected_21d_pct": null,
         "why": "+macro(Banking+4); -value:SELL_VALUE; +mom150d=+12.4%",
         "key_drivers": [
           "Positive 150d momentum +12.4%",
           "Price +11.2% above 200-day SMA",
-          "Top-5 by momentum but market filter off",
-          "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+          "Top-5 by momentum but market filter off"
         ],
         "key_risks": [
-          "Market breadth weak \u2014 Phase-1 in cash",
-          "Playbook overlay (sector Banking): -0.15 score bias from ['mf_universe_distribution_broad', 'distribution_day_signature']"
+          "Market breadth weak \u2014 Phase-1 in cash"
         ],
         "tags": [
           "MACRO_TAILWIND"
@@ -198,10 +184,7 @@
           "position_size_pkr": null,
           "hold_horizon_days": 21,
           "rationale": "ATR14=1.7% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 3.9% stop; target 2.5R = 9.8%; size sized to risk 0.5% of account.",
-          "sector_volatility_mult": 1.0,
-          "overlay_applied": [
-            "action downgraded HOLD -> WATCH by overlay"
-          ]
+          "sector_volatility_mult": 1.0
         },
         "components": {
           "predict": 0.0,
@@ -217,15 +200,14 @@
         "symbol": "NBP",
         "sector": "Banking",
         "score": 0.117,
-        "action": "WATCH",
+        "action": "HOLD",
         "conviction": "MEDIUM",
         "expected_5d_pct": null,
         "expected_21d_pct": null,
         "why": "+macro(Banking+4); -mom150d=-43.9% (high-vol)",
         "key_drivers": [
           "macro(Banking+4)",
-          "mom150d=-43.9% (high-vol)",
-          "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+          "mom150d=-43.9% (high-vol)"
         ],
         "key_risks": [],
         "tags": [
@@ -245,10 +227,7 @@
           "position_size_pkr": null,
           "hold_horizon_days": 21,
           "rationale": "ATR14=1.9% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 7.2% stop; target 2.5R = 18.0%; size sized to risk 0.5% of account.",
-          "sector_volatility_mult": 1.0,
-          "overlay_applied": [
-            "action downgraded HOLD -> WATCH by overlay"
-          ]
+          "sector_volatility_mult": 1.0
         },
         "components": {
           "predict": 0.0,
@@ -307,7 +286,7 @@
     "summary": "6 long candidates; top conviction: MCB"
   },
   "short_ideas": {
-    "count": 5,
+    "count": 7,
     "ideas": [
       {
         "symbol": "KOHC",
@@ -393,10 +372,47 @@
         ],
         "macro_sector_tilt": -5,
         "auto_promoted_from_sector": false
+      },
+      {
+        "symbol": "LOTCHEM",
+        "sector": "Conglomerate/Chem",
+        "score": -0.165,
+        "conviction": "LOW",
+        "why": "[auto-short] sector Conglomerate/Chem macro_tilt -3 -> sector-driven short; -value:SELL_VALUE; -macro(Conglomerate/Chem-3); +mom150d=+6.7%",
+        "key_drivers": [
+          "Positive 150d momentum +6.7%",
+          "Top-5 by momentum but market filter off"
+        ],
+        "key_risks": [
+          "Weakening 60d momentum -6.9%",
+          "20d weakness -9.2%"
+        ],
+        "tags": [
+          "MACRO_HEADWIND"
+        ],
+        "macro_sector_tilt": -3,
+        "auto_promoted_from_sector": true
+      },
+      {
+        "symbol": "ENGROH",
+        "sector": "Conglomerate/Chem",
+        "score": -0.146,
+        "conviction": "LOW",
+        "why": "[auto-short] sector Conglomerate/Chem macro_tilt -3 -> sector-driven short; -macro(Conglomerate/Chem-3); -mom150d=-11.5%",
+        "key_drivers": [
+          "macro(Conglomerate/Chem-3)",
+          "mom150d=-11.5%"
+        ],
+        "key_risks": [],
+        "tags": [
+          "MACRO_HEADWIND"
+        ],
+        "macro_sector_tilt": -3,
+        "auto_promoted_from_sector": true
       }
     ],
     "regime": "NORMAL",
-    "note": "5 short candidate(s); pre-filtered to drop names in supportive macro sectors."
+    "note": "7 short candidate(s); pre-filtered to drop names in supportive macro sectors."
   },
   "portfolio_review": {
     "n_holdings": 5,
@@ -443,11 +459,11 @@
         "action": "HOLD",
         "urgency": "MEDIUM",
         "note": "Mixed signals \u2014 set hard stop, no new buys.",
-        "score": 0.089,
+        "score": 0.049,
         "stop_loss_price": 309.91287500000004,
         "stop_loss_pct": 3.01,
         "target_price": 343.5378125,
-        "why": "+value:BUY_VALUE; +mom150d=+4.2%; Price +4.0% above 200-day SMA"
+        "why": "+value:BUY_VALUE; -macro(Oil & Gas E&P-1); +mom150d=+4.2%"
       },
       {
         "symbol": "MLCF",
@@ -498,17 +514,6 @@
         "bottom_score": 0.091
       },
       {
-        "sector": "Oil & Gas E&P",
-        "outlook": "NEUTRAL",
-        "macro_tilt": 0,
-        "avg_score": 0.008,
-        "n_stocks": 4,
-        "top_name": "OGDC",
-        "top_score": 0.089,
-        "bottom_name": "POL",
-        "bottom_score": -0.029
-      },
-      {
         "sector": "Power",
         "outlook": "POSITIVE",
         "macro_tilt": 1,
@@ -518,28 +523,6 @@
         "top_score": 0.017,
         "bottom_name": "KEL",
         "bottom_score": -0.019
-      },
-      {
-        "sector": "OMC/Refining",
-        "outlook": "NEUTRAL",
-        "macro_tilt": 0,
-        "avg_score": -0.012,
-        "n_stocks": 3,
-        "top_name": "ATRL",
-        "top_score": 0.032,
-        "bottom_name": "PSO",
-        "bottom_score": -0.06
-      },
-      {
-        "sector": "Misc",
-        "outlook": "NEUTRAL",
-        "macro_tilt": 0,
-        "avg_score": -0.022,
-        "n_stocks": 1,
-        "top_name": "PABC",
-        "top_score": -0.022,
-        "bottom_name": "PABC",
-        "bottom_score": -0.022
       },
       {
         "sector": "Consumer",
@@ -564,6 +547,17 @@
         "bottom_score": -0.032
       },
       {
+        "sector": "Oil & Gas E&P",
+        "outlook": "NEGATIVE",
+        "macro_tilt": -1,
+        "avg_score": -0.032,
+        "n_stocks": 4,
+        "top_name": "OGDC",
+        "top_score": 0.049,
+        "bottom_name": "POL",
+        "bottom_score": -0.069
+      },
+      {
         "sector": "Fertilizer",
         "outlook": "NEUTRAL",
         "macro_tilt": 0,
@@ -573,17 +567,6 @@
         "top_score": -0.013,
         "bottom_name": "EFERT",
         "bottom_score": -0.042
-      },
-      {
-        "sector": "Pharma",
-        "outlook": "NEUTRAL",
-        "macro_tilt": 0,
-        "avg_score": -0.037,
-        "n_stocks": 1,
-        "top_name": "SEARL",
-        "top_score": -0.037,
-        "bottom_name": "SEARL",
-        "bottom_score": -0.037
       },
       {
         "sector": "Autos",
@@ -597,15 +580,48 @@
         "bottom_score": -0.045
       },
       {
-        "sector": "Conglomerate/Chem",
+        "sector": "OMC/Refining",
         "outlook": "NEGATIVE",
         "macro_tilt": -1,
-        "avg_score": -0.066,
+        "avg_score": -0.052,
+        "n_stocks": 3,
+        "top_name": "ATRL",
+        "top_score": -0.008,
+        "bottom_name": "PSO",
+        "bottom_score": -0.1
+      },
+      {
+        "sector": "Misc",
+        "outlook": "NEGATIVE",
+        "macro_tilt": -1,
+        "avg_score": -0.062,
+        "n_stocks": 1,
+        "top_name": "PABC",
+        "top_score": -0.062,
+        "bottom_name": "PABC",
+        "bottom_score": -0.062
+      },
+      {
+        "sector": "Pharma",
+        "outlook": "NEGATIVE",
+        "macro_tilt": -1,
+        "avg_score": -0.077,
+        "n_stocks": 1,
+        "top_name": "SEARL",
+        "top_score": -0.077,
+        "bottom_name": "SEARL",
+        "bottom_score": -0.077
+      },
+      {
+        "sector": "Conglomerate/Chem",
+        "outlook": "BEARISH",
+        "macro_tilt": -3,
+        "avg_score": -0.146,
         "n_stocks": 3,
         "top_name": "EPCL",
-        "top_score": -0.047,
+        "top_score": -0.127,
         "bottom_name": "LOTCHEM",
-        "bottom_score": -0.085
+        "bottom_score": -0.165
       },
       {
         "sector": "Cement",
@@ -623,7 +639,7 @@
     "worst_sector": "Cement"
   },
   "watchlist": {
-    "count": 8,
+    "count": 7,
     "names": [
       {
         "symbol": "MCB",
@@ -694,17 +710,6 @@
           "Wait for volume breakout (>1.5x 20d avg)"
         ],
         "why": "+macro(Banking+4); -value:SELL_VALUE; -mom150d=-3.8%"
-      },
-      {
-        "symbol": "OGDC",
-        "sector": "Oil & Gas E&P",
-        "score": 0.089,
-        "triggers_to_buy": [
-          "Wait for 5d close above 20-SMA (momentum rebuild)",
-          "Wait for volume breakout (>1.5x 20d avg)",
-          "Wait for sector macro tilt to firm"
-        ],
-        "why": "+value:BUY_VALUE; +mom150d=+4.2%; Price +4.0% above 200-day SMA"
       }
     ]
   },
@@ -719,9 +724,9 @@
       },
       {
         "type": "macro",
-        "tag": "btc_risk_off",
+        "tag": "pkr_weak",
         "magnitude": "MODERATE",
-        "note": "btc_risk_off active \u2014 see macro tab."
+        "note": "pkr_weak active \u2014 see macro tab."
       }
     ]
   },
@@ -746,19 +751,23 @@
         "magnitude": "MODERATE"
       },
       {
-        "tag": "gold_down",
+        "tag": "oil_down",
         "magnitude": "MODERATE"
       },
       {
-        "tag": "btc_risk_off",
+        "tag": "pkr_weak",
         "magnitude": "MODERATE"
       }
     ],
     "sector_tilts": {
       "Banking": 4,
       "Cement": -5,
+      "Oil & Gas E&P": -1,
+      "OMC/Refining": -1,
       "Power": 1,
-      "Conglomerate/Chem": -1
+      "Conglomerate/Chem": -3,
+      "Pharma": -1,
+      "Misc": -1
     },
     "tape_state": {
       "kse100_5d_pct": 2.72,
@@ -774,7 +783,7 @@
       "Driver: **copper_down** (STRONG)",
       "Driver: **cotton_up** (STRONG)",
       "Driver: **rate_up** (MODERATE)",
-      "Sector tilts: Cement -5, Banking +4, Power +1",
+      "Sector tilts: Cement -5, Banking +4, Conglomerate/Chem -3",
       "Recommended stance: **NORMAL** (confidence: LOW)."
     ],
     "narrative": "Normal stance (LOW confidence). Top driver: copper_down (STRONG). Tape: KSE-100 +2.7%/5d, normal vol regime."
@@ -801,8 +810,7 @@
       "why": "+macro(Banking+4); -mom150d=-7.7%",
       "key_drivers": [
         "macro(Banking+4)",
-        "mom150d=-7.7%",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "mom150d=-7.7%"
       ],
       "key_risks": [],
       "tags": [
@@ -830,8 +838,7 @@
       "why": "+macro(Banking+4); -mom150d=-7.5%",
       "key_drivers": [
         "macro(Banking+4)",
-        "mom150d=-7.5%",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "mom150d=-7.5%"
       ],
       "key_risks": [],
       "tags": [
@@ -859,8 +866,7 @@
       "why": "+macro(Banking+4); -mom150d=-11.4%",
       "key_drivers": [
         "macro(Banking+4)",
-        "mom150d=-11.4%",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "mom150d=-11.4%"
       ],
       "key_risks": [],
       "tags": [
@@ -873,7 +879,7 @@
       "score": 0.127,
       "action": "HOLD",
       "conviction": "MEDIUM",
-      "expected_5d_net_pct": -0.431,
+      "expected_5d_net_pct": -0.061,
       "expected_21d_pct": null,
       "entry_price": 555.51,
       "components": {
@@ -889,12 +895,10 @@
       "key_drivers": [
         "Positive 150d momentum +12.4%",
         "Price +11.2% above 200-day SMA",
-        "Top-5 by momentum but market filter off",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "Top-5 by momentum but market filter off"
       ],
       "key_risks": [
-        "Market breadth weak \u2014 Phase-1 in cash",
-        "Playbook overlay (sector Banking): -0.15 score bias from ['mf_universe_distribution_broad', 'distribution_day_signature']"
+        "Market breadth weak \u2014 Phase-1 in cash"
       ],
       "tags": [
         "MACRO_TAILWIND"
@@ -921,8 +925,7 @@
       "why": "+macro(Banking+4); -mom150d=-43.9% (high-vol)",
       "key_drivers": [
         "macro(Banking+4)",
-        "mom150d=-43.9% (high-vol)",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "mom150d=-43.9% (high-vol)"
       ],
       "key_risks": [],
       "tags": [
@@ -963,7 +966,7 @@
       "score": 0.091,
       "action": "HOLD",
       "conviction": "LOW",
-      "expected_5d_net_pct": -0.781,
+      "expected_5d_net_pct": -0.561,
       "expected_21d_pct": null,
       "entry_price": 94.69,
       "components": {
@@ -981,8 +984,7 @@
         "Top-5 by momentum but market filter off"
       ],
       "key_risks": [
-        "Market breadth weak \u2014 Phase-1 in cash",
-        "Playbook overlay (sector Banking): -0.15 score bias from ['mf_universe_distribution_broad', 'distribution_day_signature']"
+        "Market breadth weak \u2014 Phase-1 in cash"
       ],
       "tags": [
         "MACRO_TAILWIND"
@@ -991,7 +993,7 @@
     {
       "symbol": "OGDC",
       "sector": "Oil & Gas E&P",
-      "score": 0.089,
+      "score": 0.049,
       "action": "HOLD",
       "conviction": "LOW",
       "expected_5d_net_pct": -0.561,
@@ -1002,11 +1004,11 @@
         "value": 0.8,
         "quality": 0.0,
         "momentum": 0.063,
-        "macro": 0.0,
+        "macro": -0.2,
         "flows": 0.0,
         "volume": 0.0
       },
-      "why": "+value:BUY_VALUE; +mom150d=+4.2%; Price +4.0% above 200-day SMA",
+      "why": "+value:BUY_VALUE; -macro(Oil & Gas E&P-1); +mom150d=+4.2%",
       "key_drivers": [
         "Price +4.0% above 200-day SMA",
         "Top-5 by momentum but market filter off"
@@ -1017,31 +1019,6 @@
       "tags": [
         "BUY_VALUE"
       ]
-    },
-    {
-      "symbol": "ATRL",
-      "sector": "OMC/Refining",
-      "score": 0.032,
-      "action": "HOLD",
-      "conviction": "LOW",
-      "expected_5d_net_pct": null,
-      "expected_21d_pct": null,
-      "entry_price": null,
-      "components": {
-        "predict": 0.0,
-        "value": 0.0,
-        "quality": 0.0,
-        "momentum": 0.21,
-        "macro": 0.0,
-        "flows": 0.0,
-        "volume": 0.0
-      },
-      "why": "+mom150d=+29.9% (high-vol)",
-      "key_drivers": [
-        "mom150d=+29.9% (high-vol)"
-      ],
-      "key_risks": [],
-      "tags": []
     },
     {
       "symbol": "HUBC",
@@ -1122,9 +1099,9 @@
       "tags": []
     },
     {
-      "symbol": "APL",
+      "symbol": "ATRL",
       "sector": "OMC/Refining",
-      "score": -0.009,
+      "score": -0.008,
       "action": "HOLD",
       "conviction": "LOW",
       "expected_5d_net_pct": null,
@@ -1134,14 +1111,15 @@
         "predict": 0.0,
         "value": 0.0,
         "quality": 0.0,
-        "momentum": -0.059,
-        "macro": 0.0,
+        "momentum": 0.21,
+        "macro": -0.2,
         "flows": 0.0,
         "volume": 0.0
       },
-      "why": "-mom150d=-4.0%",
+      "why": "+mom150d=+29.9% (high-vol); -macro(OMC/Refining-1)",
       "key_drivers": [
-        "mom150d=-4.0%"
+        "macro(OMC/Refining-1)",
+        "mom150d=+29.9% (high-vol)"
       ],
       "key_risks": [],
       "tags": []
@@ -1172,56 +1150,6 @@
       "tags": []
     },
     {
-      "symbol": "MARI",
-      "sector": "Oil & Gas E&P",
-      "score": -0.014,
-      "action": "HOLD",
-      "conviction": "LOW",
-      "expected_5d_net_pct": null,
-      "expected_21d_pct": null,
-      "entry_price": null,
-      "components": {
-        "predict": 0.0,
-        "value": 0.0,
-        "quality": 0.0,
-        "momentum": -0.09,
-        "macro": 0.0,
-        "flows": 0.0,
-        "volume": 0.0
-      },
-      "why": "-mom150d=-6.0%",
-      "key_drivers": [
-        "mom150d=-6.0%"
-      ],
-      "key_risks": [],
-      "tags": []
-    },
-    {
-      "symbol": "PPL",
-      "sector": "Oil & Gas E&P",
-      "score": -0.015,
-      "action": "HOLD",
-      "conviction": "LOW",
-      "expected_5d_net_pct": null,
-      "expected_21d_pct": null,
-      "entry_price": null,
-      "components": {
-        "predict": 0.0,
-        "value": 0.0,
-        "quality": 0.0,
-        "momentum": -0.097,
-        "macro": 0.0,
-        "flows": 0.0,
-        "volume": 0.0
-      },
-      "why": "-mom150d=-6.5%",
-      "key_drivers": [
-        "mom150d=-6.5%"
-      ],
-      "key_risks": [],
-      "tags": []
-    },
-    {
       "symbol": "KEL",
       "sector": "Power",
       "score": -0.019,
@@ -1243,31 +1171,6 @@
       "key_drivers": [
         "macro(Power+1)",
         "mom150d=-27.5%"
-      ],
-      "key_risks": [],
-      "tags": []
-    },
-    {
-      "symbol": "PABC",
-      "sector": "Misc",
-      "score": -0.022,
-      "action": "HOLD",
-      "conviction": "LOW",
-      "expected_5d_net_pct": null,
-      "expected_21d_pct": null,
-      "entry_price": null,
-      "components": {
-        "predict": 0.0,
-        "value": 0.0,
-        "quality": 0.0,
-        "momentum": -0.145,
-        "macro": 0.0,
-        "flows": 0.0,
-        "volume": 0.0
-      },
-      "why": "-mom150d=-19.9% (high-vol)",
-      "key_drivers": [
-        "mom150d=-19.9% (high-vol)"
       ],
       "key_risks": [],
       "tags": []
@@ -1323,35 +1226,6 @@
       "tags": []
     },
     {
-      "symbol": "POL",
-      "sector": "Oil & Gas E&P",
-      "score": -0.029,
-      "action": "HOLD",
-      "conviction": "LOW",
-      "expected_5d_net_pct": -0.171,
-      "expected_21d_pct": null,
-      "entry_price": 748.84,
-      "components": {
-        "predict": 0.0,
-        "value": -0.6,
-        "quality": 0.0,
-        "momentum": 0.21,
-        "macro": 0.0,
-        "flows": 0.0,
-        "volume": 0.0
-      },
-      "why": "-value:SELL_VALUE; +mom150d=+14.2%; Positive 150d momentum +14.2%",
-      "key_drivers": [
-        "Positive 150d momentum +14.2%",
-        "Price +12.8% above 200-day SMA",
-        "Top-5 by momentum but market filter off"
-      ],
-      "key_risks": [
-        "Market breadth weak \u2014 Phase-1 in cash"
-      ],
-      "tags": []
-    },
-    {
       "symbol": "TRG",
       "sector": "Technology",
       "score": -0.032,
@@ -1372,31 +1246,6 @@
       "why": "-mom150d=-30.3% (high-vol)",
       "key_drivers": [
         "mom150d=-30.3% (high-vol)"
-      ],
-      "key_risks": [],
-      "tags": []
-    },
-    {
-      "symbol": "SEARL",
-      "sector": "Pharma",
-      "score": -0.037,
-      "action": "HOLD",
-      "conviction": "LOW",
-      "expected_5d_net_pct": null,
-      "expected_21d_pct": null,
-      "entry_price": null,
-      "components": {
-        "predict": 0.0,
-        "value": 0.0,
-        "quality": 0.0,
-        "momentum": -0.246,
-        "macro": 0.0,
-        "flows": 0.0,
-        "volume": 0.0
-      },
-      "why": "-mom150d=-35.8% (high-vol)",
-      "key_drivers": [
-        "mom150d=-35.8% (high-vol)"
       ],
       "key_risks": [],
       "tags": []
@@ -1477,9 +1326,9 @@
       "tags": []
     },
     {
-      "symbol": "EPCL",
-      "sector": "Conglomerate/Chem",
-      "score": -0.047,
+      "symbol": "APL",
+      "sector": "OMC/Refining",
+      "score": -0.049,
       "action": "HOLD",
       "conviction": "LOW",
       "expected_5d_net_pct": null,
@@ -1489,15 +1338,148 @@
         "predict": 0.0,
         "value": 0.0,
         "quality": 0.0,
-        "momentum": -0.049,
+        "momentum": -0.059,
         "macro": -0.2,
         "flows": 0.0,
         "volume": 0.0
       },
-      "why": "-macro(Conglomerate/Chem-1); -mom150d=-6.5% (high-vol)",
+      "why": "-macro(OMC/Refining-1); -mom150d=-4.0%",
       "key_drivers": [
-        "macro(Conglomerate/Chem-1)",
-        "mom150d=-6.5% (high-vol)"
+        "macro(OMC/Refining-1)",
+        "mom150d=-4.0%"
+      ],
+      "key_risks": [],
+      "tags": []
+    },
+    {
+      "symbol": "MARI",
+      "sector": "Oil & Gas E&P",
+      "score": -0.054,
+      "action": "HOLD",
+      "conviction": "LOW",
+      "expected_5d_net_pct": null,
+      "expected_21d_pct": null,
+      "entry_price": null,
+      "components": {
+        "predict": 0.0,
+        "value": 0.0,
+        "quality": 0.0,
+        "momentum": -0.09,
+        "macro": -0.2,
+        "flows": 0.0,
+        "volume": 0.0
+      },
+      "why": "-macro(Oil & Gas E&P-1); -mom150d=-6.0%",
+      "key_drivers": [
+        "macro(Oil & Gas E&P-1)",
+        "mom150d=-6.0%"
+      ],
+      "key_risks": [],
+      "tags": []
+    },
+    {
+      "symbol": "PPL",
+      "sector": "Oil & Gas E&P",
+      "score": -0.055,
+      "action": "HOLD",
+      "conviction": "LOW",
+      "expected_5d_net_pct": null,
+      "expected_21d_pct": null,
+      "entry_price": null,
+      "components": {
+        "predict": 0.0,
+        "value": 0.0,
+        "quality": 0.0,
+        "momentum": -0.097,
+        "macro": -0.2,
+        "flows": 0.0,
+        "volume": 0.0
+      },
+      "why": "-macro(Oil & Gas E&P-1); -mom150d=-6.5%",
+      "key_drivers": [
+        "macro(Oil & Gas E&P-1)",
+        "mom150d=-6.5%"
+      ],
+      "key_risks": [],
+      "tags": []
+    },
+    {
+      "symbol": "PABC",
+      "sector": "Misc",
+      "score": -0.062,
+      "action": "HOLD",
+      "conviction": "LOW",
+      "expected_5d_net_pct": null,
+      "expected_21d_pct": null,
+      "entry_price": null,
+      "components": {
+        "predict": 0.0,
+        "value": 0.0,
+        "quality": 0.0,
+        "momentum": -0.145,
+        "macro": -0.2,
+        "flows": 0.0,
+        "volume": 0.0
+      },
+      "why": "-macro(Misc-1); -mom150d=-19.9% (high-vol)",
+      "key_drivers": [
+        "macro(Misc-1)",
+        "mom150d=-19.9% (high-vol)"
+      ],
+      "key_risks": [],
+      "tags": []
+    },
+    {
+      "symbol": "POL",
+      "sector": "Oil & Gas E&P",
+      "score": -0.069,
+      "action": "HOLD",
+      "conviction": "LOW",
+      "expected_5d_net_pct": -0.171,
+      "expected_21d_pct": null,
+      "entry_price": 748.84,
+      "components": {
+        "predict": 0.0,
+        "value": -0.6,
+        "quality": 0.0,
+        "momentum": 0.21,
+        "macro": -0.2,
+        "flows": 0.0,
+        "volume": 0.0
+      },
+      "why": "-value:SELL_VALUE; +mom150d=+14.2%; -macro(Oil & Gas E&P-1)",
+      "key_drivers": [
+        "Positive 150d momentum +14.2%",
+        "Price +12.8% above 200-day SMA",
+        "Top-5 by momentum but market filter off"
+      ],
+      "key_risks": [
+        "Market breadth weak \u2014 Phase-1 in cash"
+      ],
+      "tags": []
+    },
+    {
+      "symbol": "SEARL",
+      "sector": "Pharma",
+      "score": -0.077,
+      "action": "HOLD",
+      "conviction": "LOW",
+      "expected_5d_net_pct": null,
+      "expected_21d_pct": null,
+      "entry_price": null,
+      "components": {
+        "predict": 0.0,
+        "value": 0.0,
+        "quality": 0.0,
+        "momentum": -0.246,
+        "macro": -0.2,
+        "flows": 0.0,
+        "volume": 0.0
+      },
+      "why": "-mom150d=-35.8% (high-vol); -macro(Pharma-1)",
+      "key_drivers": [
+        "macro(Pharma-1)",
+        "mom150d=-35.8% (high-vol)"
       ],
       "key_risks": [],
       "tags": []
@@ -1505,7 +1487,7 @@
     {
       "symbol": "PSO",
       "sector": "OMC/Refining",
-      "score": -0.06,
+      "score": -0.1,
       "action": "HOLD",
       "conviction": "LOW",
       "expected_5d_net_pct": null,
@@ -1516,22 +1498,51 @@
         "value": 0.0,
         "quality": 0.0,
         "momentum": -0.397,
-        "macro": 0.0,
+        "macro": -0.2,
         "flows": 0.0,
         "volume": 0.0
       },
-      "why": "-mom150d=-28.0%",
+      "why": "-mom150d=-28.0%; -macro(OMC/Refining-1)",
       "key_drivers": [
+        "macro(OMC/Refining-1)",
         "mom150d=-28.0%"
       ],
       "key_risks": [],
       "tags": []
     },
     {
+      "symbol": "EPCL",
+      "sector": "Conglomerate/Chem",
+      "score": -0.127,
+      "action": "WATCH",
+      "conviction": "LOW",
+      "expected_5d_net_pct": null,
+      "expected_21d_pct": null,
+      "entry_price": null,
+      "components": {
+        "predict": 0.0,
+        "value": 0.0,
+        "quality": 0.0,
+        "momentum": -0.049,
+        "macro": -0.6,
+        "flows": 0.0,
+        "volume": 0.0
+      },
+      "why": "-macro(Conglomerate/Chem-3); -mom150d=-6.5% (high-vol)",
+      "key_drivers": [
+        "macro(Conglomerate/Chem-3)",
+        "mom150d=-6.5% (high-vol)"
+      ],
+      "key_risks": [],
+      "tags": [
+        "MACRO_HEADWIND"
+      ]
+    },
+    {
       "symbol": "ENGROH",
       "sector": "Conglomerate/Chem",
-      "score": -0.066,
-      "action": "HOLD",
+      "score": -0.146,
+      "action": "WATCH",
       "conviction": "LOW",
       "expected_5d_net_pct": null,
       "expected_21d_pct": null,
@@ -1541,23 +1552,25 @@
         "value": 0.0,
         "quality": 0.0,
         "momentum": -0.171,
-        "macro": -0.2,
+        "macro": -0.6,
         "flows": 0.0,
         "volume": 0.0
       },
-      "why": "-macro(Conglomerate/Chem-1); -mom150d=-11.5%",
+      "why": "-macro(Conglomerate/Chem-3); -mom150d=-11.5%",
       "key_drivers": [
-        "macro(Conglomerate/Chem-1)",
+        "macro(Conglomerate/Chem-3)",
         "mom150d=-11.5%"
       ],
       "key_risks": [],
-      "tags": []
+      "tags": [
+        "MACRO_HEADWIND"
+      ]
     },
     {
       "symbol": "LOTCHEM",
       "sector": "Conglomerate/Chem",
-      "score": -0.085,
-      "action": "HOLD",
+      "score": -0.165,
+      "action": "WATCH",
       "conviction": "LOW",
       "expected_5d_net_pct": -1.291,
       "expected_21d_pct": null,
@@ -1567,11 +1580,11 @@
         "value": -0.6,
         "quality": 0.0,
         "momentum": 0.1,
-        "macro": -0.2,
+        "macro": -0.6,
         "flows": 0.0,
         "volume": 0.0
       },
-      "why": "-value:SELL_VALUE; -macro(Conglomerate/Chem-1); +mom150d=+6.7%",
+      "why": "-value:SELL_VALUE; -macro(Conglomerate/Chem-3); +mom150d=+6.7%",
       "key_drivers": [
         "Positive 150d momentum +6.7%",
         "Top-5 by momentum but market filter off"
@@ -1580,7 +1593,9 @@
         "Weakening 60d momentum -6.9%",
         "20d weakness -9.2%"
       ],
-      "tags": []
+      "tags": [
+        "MACRO_HEADWIND"
+      ]
     },
     {
       "symbol": "FCCL",
@@ -1726,15 +1741,14 @@
   "actions": [
     {
       "symbol": "MCB",
-      "bucket": "WATCH",
+      "bucket": "HOLD",
       "conviction": "MEDIUM",
       "sector": "Banking",
       "target_weight_pct": 10.0,
       "reason": "+macro(Banking+4); -mom150d=-7.7%",
       "contributing_signals": [
         "macro(Banking+4)",
-        "mom150d=-7.7%",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "mom150d=-7.7%"
       ],
       "position_plan": {
         "symbol": "MCB",
@@ -1750,23 +1764,19 @@
         "position_size_pkr": null,
         "hold_horizon_days": 21,
         "rationale": "ATR14=1.5% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 2.5% stop; target 2.5R = 6.2%; size sized to risk 0.5% of account.",
-        "sector_volatility_mult": 1.0,
-        "overlay_applied": [
-          "action downgraded HOLD -> WATCH by overlay"
-        ]
+        "sector_volatility_mult": 1.0
       }
     },
     {
       "symbol": "HBL",
-      "bucket": "WATCH",
+      "bucket": "HOLD",
       "conviction": "MEDIUM",
       "sector": "Banking",
       "target_weight_pct": 10.0,
       "reason": "+macro(Banking+4); -mom150d=-7.5%",
       "contributing_signals": [
         "macro(Banking+4)",
-        "mom150d=-7.5%",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "mom150d=-7.5%"
       ],
       "position_plan": {
         "symbol": "HBL",
@@ -1782,23 +1792,19 @@
         "position_size_pkr": null,
         "hold_horizon_days": 21,
         "rationale": "ATR14=1.0% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 2.6% stop; target 2.5R = 6.5%; size sized to risk 0.5% of account.",
-        "sector_volatility_mult": 1.0,
-        "overlay_applied": [
-          "action downgraded HOLD -> WATCH by overlay"
-        ]
+        "sector_volatility_mult": 1.0
       }
     },
     {
       "symbol": "UBL",
-      "bucket": "WATCH",
+      "bucket": "HOLD",
       "conviction": "MEDIUM",
       "sector": "Banking",
       "target_weight_pct": 10.0,
       "reason": "+macro(Banking+4); -mom150d=-11.4%",
       "contributing_signals": [
         "macro(Banking+4)",
-        "mom150d=-11.4%",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "mom150d=-11.4%"
       ],
       "position_plan": {
         "symbol": "UBL",
@@ -1814,15 +1820,12 @@
         "position_size_pkr": null,
         "hold_horizon_days": 21,
         "rationale": "ATR14=1.5% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 3.0% stop; target 2.5R = 7.4%; size sized to risk 0.5% of account.",
-        "sector_volatility_mult": 1.0,
-        "overlay_applied": [
-          "action downgraded HOLD -> WATCH by overlay"
-        ]
+        "sector_volatility_mult": 1.0
       }
     },
     {
       "symbol": "MEBL",
-      "bucket": "WATCH",
+      "bucket": "HOLD",
       "conviction": "MEDIUM",
       "sector": "Banking",
       "target_weight_pct": 10.0,
@@ -1830,8 +1833,7 @@
       "contributing_signals": [
         "Positive 150d momentum +12.4%",
         "Price +11.2% above 200-day SMA",
-        "Top-5 by momentum but market filter off",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "Top-5 by momentum but market filter off"
       ],
       "position_plan": {
         "symbol": "MEBL",
@@ -1847,23 +1849,19 @@
         "position_size_pkr": null,
         "hold_horizon_days": 21,
         "rationale": "ATR14=1.7% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 3.9% stop; target 2.5R = 9.8%; size sized to risk 0.5% of account.",
-        "sector_volatility_mult": 1.0,
-        "overlay_applied": [
-          "action downgraded HOLD -> WATCH by overlay"
-        ]
+        "sector_volatility_mult": 1.0
       }
     },
     {
       "symbol": "NBP",
-      "bucket": "WATCH",
+      "bucket": "HOLD",
       "conviction": "MEDIUM",
       "sector": "Banking",
       "target_weight_pct": 6.93,
       "reason": "+macro(Banking+4); -mom150d=-43.9% (high-vol)",
       "contributing_signals": [
         "macro(Banking+4)",
-        "mom150d=-43.9% (high-vol)",
-        "playbook:distribution_day_signature:sector_overlay:downgrade_one"
+        "mom150d=-43.9% (high-vol)"
       ],
       "position_plan": {
         "symbol": "NBP",
@@ -1879,10 +1877,7 @@
         "position_size_pkr": null,
         "hold_horizon_days": 21,
         "rationale": "ATR14=1.9% \u00d7 sector_mult=1.0\u00d7 \u00d7 1.5\u03c3 = 7.2% stop; target 2.5R = 18.0%; size sized to risk 0.5% of account.",
-        "sector_volatility_mult": 1.0,
-        "overlay_applied": [
-          "action downgraded HOLD -> WATCH by overlay"
-        ]
+        "sector_volatility_mult": 1.0
       }
     }
   ],
@@ -1892,7 +1887,7 @@
   "version": "v2",
   "pipeline_errors": [],
   "briefing_summary": {
-    "as_of": "2026-12-10T20:03:16+00:00",
+    "as_of": "2026-12-11T21:17:35+00:00",
     "regime": {
       "as_of": "2026-09-23",
       "regime": "NORMAL",
@@ -1908,6 +1903,6 @@
       "note": "Regime classification uses rule-based fallback. Connect an Anthropic API key to enable Claude-powered regime detection."
     },
     "predictions_count": 5,
-    "playbook_analogues_count": 2
+    "playbook_analogues_count": 1
   }
 }
