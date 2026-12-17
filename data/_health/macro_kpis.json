@@ -1,32 +1,30 @@
 {
   "workflow": "macro_kpis",
-  "ok": true,
-  "note": "3/3 sub-sources refreshed",
-  "as_of": "2026-12-16T20:35:02+00:00",
+  "ok": false,
+  "note": "2/3 sub-sources refreshed",
+  "as_of": "2026-12-17T10:13:37+00:00",
   "github": {
-    "run_id": "49898492343",
-    "run_number": "341",
+    "run_id": "50028875393",
+    "run_number": "342",
     "ref": "refs/heads/main",
-    "sha": "84af032dc109248f22d029721cdf5cf54abb9b1a"
+    "sha": "547816f2b131b187838be702c0fa10ae2636941d"
   },
   "payload": {
     "sbp_rates": {
       "ok": true,
-      "date": "2026-12-16",
-      "rows": 1810,
+      "date": "2026-12-17",
+      "rows": 1811,
       "tbill_3m_pct": 12.3498,
       "reserves_total_usd_mn": 26740.1
     },
     "kse100": {
-      "ok": true,
-      "date": "2026-12-16",
-      "rows": 567,
-      "kse100_close": 169811.18
+      "ok": false,
+      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     "cpi": {
       "ok": true,
-      "date": "2026-12-16",
-      "rows": 1819,
+      "date": "2026-12-17",
+      "rows": 1820,
       "cpi_yoy_pct": 9.7
     }
   }
