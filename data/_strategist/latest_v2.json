@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "headline": "CAUTIOUS \u2014 selective adds only, no new shorts",
   "regime": "CAUTIOUS",
   "regime_confidence": "MEDIUM",
@@ -25,16 +25,16 @@
       {
         "symbol": "OGDC",
         "sector": "Oil & Gas E&P",
-        "score": 0.377,
+        "score": 0.38,
         "action": "ADD",
         "conviction": "MEDIUM",
-        "expected_5d_pct": 0.084,
+        "expected_5d_pct": 0.169,
         "expected_21d_pct": null,
         "why": "+value:BUY_VALUE; +macro(Oil & Gas E&P+3); +Price +4.0% above 200-day SMA",
         "key_drivers": [
           "Price +4.0% above 200-day SMA",
           "Top-5 by momentum but market filter off",
-          "Playbook overlay (sector Oil & Gas E&P): +0.15 score bias from ['mf_universe_distribution_broad', 'pkr_devaluation_shock']",
+          "Playbook overlay (sector Oil & Gas E&P): +0.15 score bias from ['mf_universe_distribution_broad', 'pkr_devaluation_shock', 'us_iran_oil_spike']",
           "playbook:pkr_devaluation_shock:sector_overlay:upgrade_one"
         ],
         "key_risks": [
@@ -64,7 +64,7 @@
           ]
         },
         "components": {
-          "predict": 0.558,
+          "predict": 0.567,
           "value": 0.8,
           "quality": 0.0,
           "momentum": 0.063,
@@ -610,7 +610,7 @@
         "action": "HOLD",
         "urgency": "LOW",
         "note": "Score supports the position \u2014 hold.",
-        "score": 0.377,
+        "score": 0.38,
         "stop_loss_price": 309.91287500000004,
         "stop_loss_pct": 3.01,
         "target_price": 343.5378125,
@@ -657,10 +657,10 @@
         "sector": "Oil & Gas E&P",
         "outlook": "BULLISH",
         "macro_tilt": 3,
-        "avg_score": 0.212,
+        "avg_score": 0.213,
         "n_stocks": 4,
         "top_name": "OGDC",
-        "top_score": 0.377,
+        "top_score": 0.38,
         "bottom_name": "PPL",
         "bottom_score": 0.105
       },
@@ -961,14 +961,14 @@
     {
       "symbol": "OGDC",
       "sector": "Oil & Gas E&P",
-      "score": 0.377,
+      "score": 0.38,
       "action": "ADD",
       "conviction": "MEDIUM",
-      "expected_5d_net_pct": 0.084,
+      "expected_5d_net_pct": 0.169,
       "expected_21d_pct": null,
       "entry_price": 319.52,
       "components": {
-        "predict": 0.558,
+        "predict": 0.567,
         "value": 0.8,
         "quality": 0.0,
         "momentum": 0.063,
@@ -980,7 +980,7 @@
       "key_drivers": [
         "Price +4.0% above 200-day SMA",
         "Top-5 by momentum but market filter off",
-        "Playbook overlay (sector Oil & Gas E&P): +0.15 score bias from ['mf_universe_distribution_broad', 'pkr_devaluation_shock']",
+        "Playbook overlay (sector Oil & Gas E&P): +0.15 score bias from ['mf_universe_distribution_broad', 'pkr_devaluation_shock', 'us_iran_oil_spike']",
         "playbook:pkr_devaluation_shock:sector_overlay:upgrade_one"
       ],
       "key_risks": [
@@ -1937,7 +1937,7 @@
       "contributing_signals": [
         "Price +4.0% above 200-day SMA",
         "Top-5 by momentum but market filter off",
-        "Playbook overlay (sector Oil & Gas E&P): +0.15 score bias from ['mf_universe_distribution_broad', 'pkr_devaluation_shock']",
+        "Playbook overlay (sector Oil & Gas E&P): +0.15 score bias from ['mf_universe_distribution_broad', 'pkr_devaluation_shock', 'us_iran_oil_spike']",
         "playbook:pkr_devaluation_shock:sector_overlay:upgrade_one"
       ],
       "position_plan": {
@@ -2084,7 +2084,7 @@
   "version": "v2",
   "pipeline_errors": [],
   "briefing_summary": {
-    "as_of": "2026-12-17T11:11:58+00:00",
+    "as_of": "2026-12-18T10:44:48+00:00",
     "regime": {
       "as_of": "2026-09-23",
       "regime": "NORMAL",
@@ -2100,6 +2100,6 @@
       "note": "Regime classification uses rule-based fallback. Connect an Anthropic API key to enable Claude-powered regime detection."
     },
     "predictions_count": 5,
-    "playbook_analogues_count": 2
+    "playbook_analogues_count": 3
   }
 }
