@@ -2,12 +2,12 @@
   "workflow": "macro_kpis",
   "ok": true,
   "note": "3/3 sub-sources refreshed",
-  "as_of": "2026-12-24T10:45:16+00:00",
+  "as_of": "2026-12-24T18:03:34+00:00",
   "github": {
-    "run_id": "51568361819",
-    "run_number": "352",
+    "run_id": "51639897831",
+    "run_number": "353",
     "ref": "refs/heads/main",
-    "sha": "ee56b3d45a3bc8a7533a6ba5ac049b0a13e4b427"
+    "sha": "8d43a6f8559ca0fb5a645aaa542eeb2afbc66826"
   },
   "payload": {
     "sbp_rates": {
@@ -15,7 +15,7 @@
       "date": "2026-12-24",
       "rows": 1816,
       "tbill_3m_pct": 12.4707,
-      "reserves_total_usd_mn": 26935.7
+      "reserves_total_usd_mn": 27627.3
     },
     "kse100": {
       "ok": true,
