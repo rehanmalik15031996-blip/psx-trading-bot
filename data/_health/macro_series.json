@@ -2,12 +2,12 @@
   "workflow": "macro_series",
   "ok": true,
   "note": "7/7 series refreshed",
-  "as_of": "2026-12-24T07:55:49+00:00",
+  "as_of": "2026-12-25T08:10:56+00:00",
   "github": {
-    "run_id": "51540347883",
-    "run_number": "179",
+    "run_id": "51752981218",
+    "run_number": "180",
     "ref": "refs/heads/main",
-    "sha": "9ea3f02f3457ee919ff804f2749452fe20b5ceb3"
+    "sha": "9e939597dcd6de839ebd86dcf4fce8d0afb37744"
   },
   "payload": {
     "results": [
@@ -17,7 +17,7 @@
         "ticker": "BZ=F",
         "rows": 1760,
         "last_date": "2026-12-24",
-        "last_value": 87.95
+        "last_value": 90.8
       },
       {
         "ok": true,
@@ -25,7 +25,7 @@
         "ticker": "CL=F",
         "rows": 1759,
         "last_date": "2026-12-24",
-        "last_value": 81.0
+        "last_value": 80.93
       },
       {
         "ok": true,
@@ -33,7 +33,7 @@
         "ticker": "GC=F",
         "rows": 1759,
         "last_date": "2026-12-24",
-        "last_value": 3669.4
+        "last_value": 3646.7
       },
       {
         "ok": true,
@@ -41,7 +41,7 @@
         "ticker": "HG=F",
         "rows": 1760,
         "last_date": "2026-12-24",
-        "last_value": 5.519
+        "last_value": 5.455
       },
       {
         "ok": true,
@@ -49,23 +49,23 @@
         "ticker": "CT=F",
         "rows": 1758,
         "last_date": "2026-12-24",
-        "last_value": 88.99
+        "last_value": 88.19
       },
       {
         "ok": true,
         "key": "btc",
         "ticker": "BTC-USD",
-        "rows": 2550,
-        "last_date": "2026-12-24",
-        "last_value": 47772.379
+        "rows": 2551,
+        "last_date": "2026-12-25",
+        "last_value": 49878.711
       },
       {
         "ok": true,
         "key": "usdpkr",
         "ticker": "PKR=X",
-        "rows": 1817,
-        "last_date": "2026-12-24",
-        "last_value": 276.623
+        "rows": 1818,
+        "last_date": "2026-12-25",
+        "last_value": 276.222
       }
     ],
     "latest_dates": {
@@ -74,8 +74,8 @@
       "gold": "2026-12-24",
       "copper": "2026-12-24",
       "cotton": "2026-12-24",
-      "btc": "2026-12-24",
-      "usdpkr": "2026-12-24"
+      "btc": "2026-12-25",
+      "usdpkr": "2026-12-25"
     }
   }
 }
