@@ -1,24 +1,22 @@
 {
   "workflow": "news_scoring",
   "ok": true,
-  "note": "scored 41 new of 146 fetched [RULE-BASED FALLBACK -- no LLM key available]",
-  "as_of": "2026-12-25T08:21:44+00:00",
+  "note": "scored 20 new of 137 fetched [RULE-BASED FALLBACK -- no LLM key available]",
+  "as_of": "2026-12-25T15:22:02+00:00",
   "github": {
-    "run_id": "51754387842",
-    "run_number": "535",
+    "run_id": "51806264795",
+    "run_number": "536",
     "ref": "refs/heads/main",
-    "sha": "06ac03ac9eb18306e02af6d32396f4ff39dca9db"
+    "sha": "89280c5747fa3c54ba2519d801d64d230ef4e7ed"
   },
   "payload": {
-    "scored": 41,
-    "fetched": 146,
+    "scored": 20,
+    "fetched": 137,
     "by_category": {
-      "OTHER": 17,
-      "GEOPOLITICS": 9,
-      "POLICY": 6,
-      "MACRO": 4,
-      "COMMODITY": 3,
-      "GLOBAL": 2
+      "OTHER": 10,
+      "POLICY": 7,
+      "GEOPOLITICS": 2,
+      "MACRO": 1
     },
     "used_fallback": true
   }
