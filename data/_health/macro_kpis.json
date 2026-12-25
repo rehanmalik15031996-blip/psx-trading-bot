@@ -1,13 +1,13 @@
 {
   "workflow": "macro_kpis",
-  "ok": true,
-  "note": "3/3 sub-sources refreshed",
-  "as_of": "2026-12-25T10:53:58+00:00",
+  "ok": false,
+  "note": "2/3 sub-sources refreshed",
+  "as_of": "2026-12-25T18:04:32+00:00",
   "github": {
-    "run_id": "51773587660",
-    "run_number": "354",
+    "run_id": "51826225855",
+    "run_number": "355",
     "ref": "refs/heads/main",
-    "sha": "6504d943357d9522986cc800fd7c1b990ff589da"
+    "sha": "9308d8a9932d724171406c3e1abde8f90972ab0d"
   },
   "payload": {
     "sbp_rates": {
@@ -18,10 +18,8 @@
       "reserves_total_usd_mn": 27627.3
     },
     "kse100": {
-      "ok": true,
-      "date": "2026-12-25",
-      "rows": 574,
-      "kse100_close": 167226.65
+      "ok": false,
+      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     "cpi": {
       "ok": true,
