@@ -1,21 +1,20 @@
 {
   "workflow": "financial_results",
   "ok": true,
-  "note": "new=0 total=317 errors=3",
-  "as_of": "2026-12-19T11:48:37+00:00",
+  "note": "new=0 total=317 errors=2",
+  "as_of": "2026-12-26T12:47:46+00:00",
   "github": {
-    "run_id": "50483486777",
-    "run_number": "36",
+    "run_id": "51949677872",
+    "run_number": "37",
     "ref": "refs/heads/main",
-    "sha": "41a1dff1141ed1c47f887b1bd796879efdfd77c2"
+    "sha": "ae09c12b3be8e0f79cdb70cfc8ef0f55d6c3bb68"
   },
   "payload": {
     "new": 0,
     "total": 317,
     "errors": [
       "EPCL/288115-1: download: HTTPError: 404 Client Error: Not Found for url: https://dps.psx.com.pk/download/document/288115-1.pdf",
-      "MCB/287767-1: download: HTTPError: 404 Client Error: Not Found for url: https://dps.psx.com.pk/download/document/287767-1.pdf",
-      "MCB/287768-1: download: HTTPError: 404 Client Error: Not Found for url: https://dps.psx.com.pk/download/document/287768-1.pdf"
+      "MCB/287767-1: download: HTTPError: 404 Client Error: Not Found for url: https://dps.psx.com.pk/download/document/287767-1.pdf"
     ]
   }
 }
