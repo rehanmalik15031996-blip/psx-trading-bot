@@ -1,17 +1,17 @@
 {
   "workflow": "overnight",
   "ok": true,
-  "note": "525 rows, last 2026-12-25",
-  "as_of": "2026-12-25T11:11:20+00:00",
+  "note": "525 rows, last 2026-12-28",
+  "as_of": "2026-12-28T12:35:45+00:00",
   "github": {
-    "run_id": "51775741874",
-    "run_number": "187",
+    "run_id": "52296116426",
+    "run_number": "188",
     "ref": "refs/heads/main",
-    "sha": "3cbcf3f4aab6f27db9518c3f758c5f6a1351a226"
+    "sha": "15ab061f92826128f14cc3085215fbbfa7071ffe"
   },
   "payload": {
     "rows": 525,
-    "last_date": "2026-12-25",
+    "last_date": "2026-12-28",
     "tickers": [
       "sp500",
       "vix",
