@@ -2,12 +2,12 @@
   "workflow": "macro_series",
   "ok": true,
   "note": "7/7 series refreshed",
-  "as_of": "2026-12-29T08:51:57+00:00",
+  "as_of": "2026-12-30T08:43:09+00:00",
   "github": {
-    "run_id": "52485358940",
-    "run_number": "182",
+    "run_id": "52714126139",
+    "run_number": "183",
     "ref": "refs/heads/main",
-    "sha": "029b5e14760f8cb821f860ebfa01fdfc1a817e9c"
+    "sha": "db1becc5cefe3b8fe399ad00c2ee0a4dc5a83fd1"
   },
   "payload": {
     "results": [
@@ -15,67 +15,67 @@
         "ok": true,
         "key": "brent",
         "ticker": "BZ=F",
-        "rows": 1762,
-        "last_date": "2026-12-29",
-        "last_value": 88.5
+        "rows": 1763,
+        "last_date": "2026-12-30",
+        "last_value": 85.95
       },
       {
         "ok": true,
         "key": "wti",
         "ticker": "CL=F",
-        "rows": 1761,
-        "last_date": "2026-12-29",
-        "last_value": 80.63
+        "rows": 1762,
+        "last_date": "2026-12-30",
+        "last_value": 77.9
       },
       {
         "ok": true,
         "key": "gold",
         "ticker": "GC=F",
-        "rows": 1761,
-        "last_date": "2026-12-29",
-        "last_value": 3635.4
+        "rows": 1762,
+        "last_date": "2026-12-30",
+        "last_value": 3568.4
       },
       {
         "ok": true,
         "key": "copper",
         "ticker": "HG=F",
-        "rows": 1762,
-        "last_date": "2026-12-29",
-        "last_value": 5.518
+        "rows": 1763,
+        "last_date": "2026-12-30",
+        "last_value": 5.496
       },
       {
         "ok": true,
         "key": "cotton",
         "ticker": "CT=F",
-        "rows": 1760,
-        "last_date": "2026-12-29",
-        "last_value": 84.28
+        "rows": 1761,
+        "last_date": "2026-12-30",
+        "last_value": 83.3
       },
       {
         "ok": true,
         "key": "btc",
         "ticker": "BTC-USD",
-        "rows": 2555,
-        "last_date": "2026-12-29",
-        "last_value": 48685.871
+        "rows": 2556,
+        "last_date": "2026-12-30",
+        "last_value": 48695.711
       },
       {
         "ok": true,
         "key": "usdpkr",
         "ticker": "PKR=X",
-        "rows": 1820,
-        "last_date": "2026-12-29",
-        "last_value": 276.006
+        "rows": 1821,
+        "last_date": "2026-12-30",
+        "last_value": 276.142
       }
     ],
     "latest_dates": {
-      "brent": "2026-12-29",
-      "wti": "2026-12-29",
-      "gold": "2026-12-29",
-      "copper": "2026-12-29",
-      "cotton": "2026-12-29",
-      "btc": "2026-12-29",
-      "usdpkr": "2026-12-29"
+      "brent": "2026-12-30",
+      "wti": "2026-12-30",
+      "gold": "2026-12-30",
+      "copper": "2026-12-30",
+      "cotton": "2026-12-30",
+      "btc": "2026-12-30",
+      "usdpkr": "2026-12-30"
     }
   }
 }
