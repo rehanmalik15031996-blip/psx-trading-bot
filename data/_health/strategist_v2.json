@@ -1,11 +1,11 @@
 {
-  "ts": "2026-12-30T12:10:47.582457",
+  "ts": "2026-12-31T12:39:25.741090",
   "pipeline": "v2",
   "model": "rule-based-v2",
   "fallback": true,
-  "n_longs": 2,
-  "n_shorts": 4,
-  "regime": "NORMAL",
+  "n_longs": 10,
+  "n_shorts": 2,
+  "regime": "CAUTIOUS",
   "errors": [],
   "ok": true
 }
